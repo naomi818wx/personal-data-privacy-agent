@@ -71,6 +71,7 @@ python -m uvicorn app.main:app --reload
 The API is currently available locally during development through FastAPI Swagger UI:
 
 FastAPI Swagger UI: http://127.0.0.1:8000/docs
+
 Health Check: http://127.0.0.1:8000/docs#/default/health_check_health_get <----Current progress
 
 **Deployment:** Planned. The frontend will be deployed using Netlify, while the FastAPI backend will require a separate hosting service. Once deployment is complete, the API documentation will be accessible through the deployed backend URL.
