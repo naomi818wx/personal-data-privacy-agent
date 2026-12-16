@@ -1,0 +1,26 @@
+﻿{
+  "applications": [
+    {
+      "application_name": "Shopee",
+      "permissions": [
+        {
+          "permission_name": "Basic profile information",
+          "status": "granted"
+        },
+        {
+          "permission_name": "Email address",
+          "status": "granted"
+        }
+      ]
+    },
+    {
+      "application_name": "Example Mobile Game",
+      "permissions": [
+        {
+          "permission_name": "Basic profile information",
+          "status": "granted"
+        }
+      ]
+    }
+  ]
+}

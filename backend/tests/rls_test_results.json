@@ -1,0 +1,472 @@
+[
+    {
+        "test": "User A cannot read User B's users",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's users",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's connected_account",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's connected_account",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's application",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's application",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's permission",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's permission",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's permission_snapshot",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's permission_snapshot",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's privacy_policy",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's privacy_policy",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's policy_analysis",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's policy_analysis",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's app_snapshot",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's app_snapshot",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's user_preference",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's user_preference",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's risk_assessment",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's risk_assessment",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's risk_report",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's risk_report",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot read User B's alerts",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User B cannot read User A's alerts",
+        "status": "PASS",
+        "detail": "Other user's record is not visible"
+    },
+    {
+        "test": "User A cannot update User B's connected_account",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's connected_account",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's application",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's application",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's permission",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's permission",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's permission_snapshot",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's permission_snapshot",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's privacy_policy",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's privacy_policy",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's policy_analysis",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's policy_analysis",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's app_snapshot",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's app_snapshot",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's user_preference",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's user_preference",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's risk_assessment",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's risk_assessment",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's risk_report",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's risk_report",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot update User B's alerts",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User B cannot update User A's alerts",
+        "status": "PASS",
+        "detail": "No record was updated"
+    },
+    {
+        "test": "User A cannot delete User B's connected_account",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's connected_account",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's application",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's application",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's permission",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's permission",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's permission_snapshot",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's permission_snapshot",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's privacy_policy",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's privacy_policy",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's policy_analysis",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's policy_analysis",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's app_snapshot",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's app_snapshot",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's user_preference",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's user_preference",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's risk_assessment",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's risk_assessment",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's risk_report",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's risk_report",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A cannot delete User B's alerts",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User B cannot delete User A's alerts",
+        "status": "PASS",
+        "detail": "No record was deleted"
+    },
+    {
+        "test": "User A's users still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's users still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's connected_account still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's connected_account still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's application still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's application still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's permission still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's permission still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's permission_snapshot still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's permission_snapshot still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's privacy_policy still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's privacy_policy still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's policy_analysis still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's policy_analysis still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's app_snapshot still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's app_snapshot still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's user_preference still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's user_preference still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's risk_assessment still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's risk_assessment still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's risk_report still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's risk_report still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A's alerts still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User B's alerts still exists",
+        "status": "PASS",
+        "detail": "Original record remains accessible"
+    },
+    {
+        "test": "User A can read active provider",
+        "status": "PASS",
+        "detail": "Active shared provider is accessible"
+    },
+    {
+        "test": "User B can read active provider",
+        "status": "PASS",
+        "detail": "Active shared provider is accessible"
+    }
+]

@@ -1,0 +1,39 @@
+﻿{
+  "applications": [
+    {
+      "application_name": "Example Mail Integration",
+      "permissions": [
+        {
+          "permission_name": "Mail.Read",
+          "status": "granted"
+        },
+        {
+          "permission_name": "User.Read",
+          "status": "granted"
+        }
+      ]
+    },
+    {
+      "application_name": "Example File Organizer",
+      "permissions": [
+        {
+          "permission_name": "Files.Read",
+          "status": "granted"
+        },
+        {
+          "permission_name": "User.Read",
+          "status": "granted"
+        }
+      ]
+    },
+    {
+      "application_name": "Example Calendar Integration",
+      "permissions": [
+        {
+          "permission_name": "Calendars.Read",
+          "status": "granted"
+        }
+      ]
+    }
+  ]
+}
